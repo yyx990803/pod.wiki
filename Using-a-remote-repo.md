@@ -5,7 +5,7 @@ Here I'm using a blank test repo.
 
 #### 2. Make sure the pod web service is up
 
-![web](http://i.imgur.com/vpqthAT.png)
+![web](http://i.imgur.com/0Hsg52I.png)
 
 #### 3. Setup github remote hook
 
