@@ -16,3 +16,8 @@ Goto your repo -> Settings -> Service Hooks, and add a hook to pod's web service
 #### 4. Push and profit
 
 If you push to the GitHub repo, your remote app will fetch everything, hard reset to the head of the branch it's tracking, then restart itself. If things go wrong, check `~/.pm2/logs/pod-web-service-err.log` and `~/.pm2/logs/pod-web-service-out.log`.
+
+Several things to note:
+
+- By default the remote app tracks the master branch only. If you want to change that, add a "branch" field in the pod config for that app.
+- You can skip a restart by adding `[pod skip]` in your commit message.
