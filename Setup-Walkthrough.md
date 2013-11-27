@@ -20,8 +20,7 @@ The following happens on your local dev machine.
 
 - Make sure your app's main file is `app.js`. If it's using a different name, you can either edit the config file on the server (`~/.podrc`) or specify it in the app's `package.json`'s "main" field.
 - The path to the bare repo was listed in the output of last step.
-- I've setup my VPS to be aliased "do" in my `~/.ssh/config`.
-- You might notice that "fatal: bad default ref HEAD" error, that's fine because the script is trying to determine the last commit of the remote repo but it is still empty at this moment.
+- I've setup my VPS to be aliased "do" in my `~/.ssh/config` here, you can either do that or use raw username@ip format.
 
 ``` bash
 $ git remote add deploy ssh://do/srv/stuff/repos/myapp.git
@@ -34,6 +33,8 @@ $ git remote add deploy ssh://do/srv/stuff/repos/myapp.git
 ![push2](http://i.imgur.com/XhcNXzH.png)
 
 Tada! The app is running!
+
+You might notice there's a "fatal: bad default revision HEAD" error, but that's fine because the post-receive hook tries to determine the last commit of the remote repo in case things go wrong so pod can revert the working copy to it. Since this is the first push, the repo is still empty, hence that error. Just ignore it.
 
 #### 5. Check status on server
 
