@@ -18,6 +18,10 @@ You will be prompted to choose a place for pod to settle down. If the target dir
 
 The following happens on your local dev machine. Notice the path to the bare repo was listed in the output of last step. Also I've setup my VPS to be aliased "do" in my `~/.ssh/config`.
 
+``` bash
+$ git remote add deploy ssh://do/srv/stuff/repos/myapp.git
+```
+
 ![push1](http://i.imgur.com/9Mfr2wb.png)
 
 ... skipping all the `npm install` remote messages...
