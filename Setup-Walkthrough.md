@@ -6,11 +6,7 @@ $ npm install -g pod
 
 #### 2. Run pod for the first time
 
-You will be prompted to choose a place for pod to settle down:
-
-![first](http://i.imgur.com/62SXXuE.png)
-
-You can provide absolute or relative path (resolved against your current working directory). If the target directory does not exist, you can let pod create it for you:
+You will be prompted to choose a place for pod to settle down. If the target directory does not exist, you can let pod create it for you:
 
 ![dir](http://i.imgur.com/jfPBrUY.png)
 
