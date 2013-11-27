@@ -16,7 +16,7 @@ You will be prompted to choose a place for pod to settle down. If the target dir
 
 #### 4. Push!
 
-The following happens on your local dev machine. Notice the path to the bare repo was listed in the output of last step. Also I've setup my VPS to be aliased "do" in my `~/.ssh/config`.
+The following happens on your local dev machine. Notice the path to the bare repo was listed in the output of last step. Also I've setup my VPS to be aliased "do" in my `~/.ssh/config`. You might notice that "fatal: bad default ref HEAD" error, that's fine because the script is trying to determine the last commit of the remote repo but it is still empty at this moment.
 
 ``` bash
 $ git remote add deploy ssh://do/srv/stuff/repos/myapp.git
