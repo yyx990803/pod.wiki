@@ -15,4 +15,4 @@ Goto your repo -> Settings -> Service Hooks, and add a hook to pod's web service
 
 #### 4. Push and profit
 
-If you push to the GitHub repo, your remote app will fetch everything, hard reset to the head of the branch it's tracking, then restart itself. If things go wrong, check `~/.pm2/logs/pod-web-interface-err.log` and `~/.pm2/logs/pod-web-interface-out.log`.
+If you push to the GitHub repo, your remote app will fetch everything, hard reset to the head of the branch it's tracking, then restart itself. If things go wrong, check `~/.pm2/logs/pod-web-service-err.log` and `~/.pm2/logs/pod-web-service-out.log`.
