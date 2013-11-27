@@ -18,7 +18,7 @@ You will be prompted to choose a place for pod to settle down. If the target dir
 
 The following happens on your local dev machine.
 
-- Make sure your app's main file is `app.js`. If it's using a different name, you can either edit the config file on the server (`~/.podrc`) or specify it in the app's `package.json`.
+- Make sure your app's main file is `app.js`. If it's using a different name, you can either edit the config file on the server (`~/.podrc`) or specify it in the app's `package.json`'s "main" field.
 - The path to the bare repo was listed in the output of last step.
 - I've setup my VPS to be aliased "do" in my `~/.ssh/config`.
 - You might notice that "fatal: bad default ref HEAD" error, that's fine because the script is trying to determine the last commit of the remote repo but it is still empty at this moment.
