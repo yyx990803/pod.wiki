@@ -1,3 +1,7 @@
+#### 0. Add your SSH key to GitHub
+
+If you haven't done so already: https://help.github.com/articles/generating-ssh-keys/
+
 #### 1. Create a remote app
 
 Here I'm using a blank test repo.  
